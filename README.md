@@ -13,6 +13,16 @@ Nền tảng học tập trực tuyến: **giảng viên** tạo khóa học, đ
 | Sinh viên | Xem và tìm lớp đang mở, ghi danh / hủy ghi danh; học bài, tải tài liệu, đánh dấu hoàn thành (tiến trình %); nộp bài (text hoặc file), nộp lại khi chưa chấm; xem điểm |
 | Admin | Thống kê tổng quan; khóa / mở khóa tài khoản; quản lý toàn bộ khóa học; CRUD danh mục |
 
+## Ảnh chụp màn hình
+
+| Sinh viên – nội dung khóa học | Giảng viên – chấm bài |
+|---|---|
+| ![](docs/screenshots/04-sv-noi-dung-khoa-hoc.png) | ![](docs/screenshots/15-gv-cham-bai.png) |
+| **Giảng viên – tiến trình sinh viên** | **Admin – quản lý người dùng** |
+| ![](docs/screenshots/14-gv-sinh-vien-tien-trinh.png) | ![](docs/screenshots/17-admin-nguoi-dung.png) |
+
+Xem thêm trong thư mục [docs/screenshots](docs/screenshots).
+
 ## Cấu trúc thư mục
 
 ```
